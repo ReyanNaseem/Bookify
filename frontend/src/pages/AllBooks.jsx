@@ -9,7 +9,7 @@ export const AllBooks = () => {
       const fetchData = async () => {
         try {
           const response = await axios.get(
-            "http://localhost:8080/api/v1/users/getAllBook"
+            "https://bookify-online-store.vercel.app/api/v1/users/getAllBook"
           );
           // console.log(response.data.data);
           setData(response.data.data);

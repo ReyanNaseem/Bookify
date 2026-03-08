@@ -33,7 +33,7 @@ export const AddBook = () => {
     try {
 
       await axios.post(
-        "http://localhost:8080/api/v1/users/addBook",
+        "https://bookify-online-store.vercel.app/api/v1/users/addBook",
         {
           ...formData,
           price: Number(formData.price) // ensure number type

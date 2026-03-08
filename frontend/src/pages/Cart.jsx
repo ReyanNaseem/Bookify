@@ -17,7 +17,7 @@ export const Cart = () => {
   const fetchCartBooks = async () => {
     try {
       const response = await axios.get(
-        "http://localhost:8080/api/v1/users/getCart",
+        "https://bookify-online-store.vercel.app/api/v1/users/getCart",
         { headers }
       );
 
@@ -41,7 +41,7 @@ export const Cart = () => {
   const handleRemoveFromCart = async (bookId) => {
   try {
     await axios.put(
-      `http://localhost:8080/api/v1/users/removeFromCart/${bookId}`,
+      `https://bookify-online-store.vercel.app/api/v1/users/removeFromCart/${bookId}`,
       {},
       {
         headers: {
@@ -75,7 +75,7 @@ export const Cart = () => {
   const handlePlaceOrder = async () => {
     try {
       const response = await axios.post(
-        "http://localhost:8080/api/v1/users/placeOrder",
+        "https://bookify-online-store.vercel.app/api/v1/users/placeOrder",
         {
           order: cartBooks, // ✅ backend expects order array
         },

@@ -15,7 +15,7 @@ export const ViewBookDetails = () => {
   const fetchBook = async () => {
     try {
       const res = await axios.get(
-        `http://localhost:8080/api/v1/users/getBook/${id}`
+        `https://bookify-online-store.vercel.app/api/v1/users/getBook/${id}`
       );
       setBook(res.data.data);
     } catch (error) {

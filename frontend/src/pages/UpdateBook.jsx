@@ -32,7 +32,7 @@ export const UpdateBook = () => {
     const fetchBook = async () => {
       try {
         const response = await axios.get(
-          `http://localhost:8080/api/v1/users/getBook/${id}`
+          `https://bookify-online-store.vercel.app/api/v1/users/getBook/${id}`
         );
 
         const book = response.data.data;
@@ -70,7 +70,7 @@ export const UpdateBook = () => {
     try {
 
       await axios.put(
-        "http://localhost:8080/api/v1/users/updateBook",
+        "https://bookify-online-store.vercel.app/api/v1/users/updateBook",
         {
           ...formData,
           price: Number(formData.price)

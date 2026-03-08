@@ -15,7 +15,7 @@ export const Favourites = () => {
   const fetchFavourites = async () => {
     try {
       const response = await axios.get(
-        "http://localhost:8080/api/v1/users/getFavBooks",
+        "https://bookify-online-store.vercel.app/api/v1/users/getFavBooks",
         { headers }
       );
       setFavouriteBooks(response.data.data);
@@ -29,7 +29,7 @@ export const Favourites = () => {
   const handleRemoveFavourite = async (bookId) => {
     try {
       await axios.put(
-        "http://localhost:8080/api/v1/users/removeBookFromFav",
+        "https://bookify-online-store.vercel.app/api/v1/users/removeBookFromFav",
         {},
         {
           headers: {

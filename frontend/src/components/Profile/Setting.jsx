@@ -22,7 +22,7 @@ export const Setting = () => {
   const fetchUser = async () => {
     try {
       const response = await axios.post(
-        "http://localhost:8080/api/v1/users/getUser",
+        "https://bookify-online-store.vercel.app/api/v1/users/getUser",
         {},
         { headers }
       );
@@ -59,7 +59,7 @@ export const Setting = () => {
 
     try {
       await axios.put(
-        `http://localhost:8080/api/v1/users/updateAddress/${user._id}`,
+        `https://bookify-online-store.vercel.app/api/v1/users/updateAddress/${user._id}`,
         formData,
         { headers }
       );

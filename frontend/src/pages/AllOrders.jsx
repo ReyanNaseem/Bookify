@@ -18,7 +18,7 @@ export const AllOrders = () => {
   const fetchOrders = async () => {
     try {
       const response = await axios.get(
-        "http://localhost:8080/api/v1/users/getAllOrders",
+        "https://bookify-online-store.vercel.app/api/v1/users/getAllOrders",
         { headers }
       );
 
@@ -39,7 +39,7 @@ export const AllOrders = () => {
     try {
 
       await axios.put(
-        `http://localhost:8080/api/v1/users/updateOrderStatus/${orderId}`,
+        `https://bookify-online-store.vercel.app/api/v1/users/updateOrderStatus/${orderId}`,
         { status: newStatus },
         { headers }
       );

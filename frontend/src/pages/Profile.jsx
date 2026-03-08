@@ -14,7 +14,7 @@ export const Profile = () => {
   }
   useEffect(() => {
     const fetch = async () => {
-      const response = await axios.post("http://localhost:8080/api/v1/users/getUser", {}, { headers })
+      const response = await axios.post("https://bookify-online-store.vercel.app/api/v1/users/getUser", {}, { headers })
       setProfile(response.data);
     }
     fetch();

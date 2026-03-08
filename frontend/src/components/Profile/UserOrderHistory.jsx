@@ -17,7 +17,7 @@ export const UserOrderHistory = () => {
   const fetchOrders = async () => {
     try {
       const response = await axios.get(
-        "http://localhost:8080/api/v1/users/getOrderHistory",
+        "https://bookify-online-store.vercel.app/api/v1/users/getOrderHistory",
         { headers }
       );
 
